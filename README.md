@@ -7,7 +7,7 @@ The main balance control code is based on the excellent implementation from
 
 ## Youtube Video
 
-[![alt text](pic/IMG_4098.jpg)](https://www.youtube.com/watch?v=AKe0W_ODU1k "title")
+[![alt text](pic/IMG_4121.jpg)](https://www.youtube.com/watch?v=AKe0W_ODU1k "title")
 
 ## Parts List
 
